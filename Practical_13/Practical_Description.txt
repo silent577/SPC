@@ -1,0 +1,11 @@
+PRACTICAL 13: COUNT DIGITS AND REVERSE A NUMBER
+
+Objective: Count the digits in a number and display its reverse.
+
+Tasks:
+1. Accept an integer.
+2. Use division and remainder operations to process its digits.
+3. Count the digits.
+4. Construct and print the reversed number.
+
+Learning outcome: Use loops and arithmetic operators to process individual digits.

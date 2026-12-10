@@ -1,0 +1,12 @@
+PRACTICAL 20: USER-DEFINED FUNCTIONS
+
+Objective: Create and use functions for common programming tasks.
+
+Programs:
+A. Calculate the factorial of a number.
+B. Check whether a number is prime.
+C. Swap two numbers.
+
+Tasks: Define suitable functions, pass required arguments, return or display results as appropriate, and call the functions from main().
+
+Learning outcome: Understand function definitions, calls, parameters, and modular programming.

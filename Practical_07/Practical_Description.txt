@@ -1,0 +1,11 @@
+PRACTICAL 07: OPERATORS IN C
+
+Objective: Demonstrate different categories of C operators.
+
+Tasks:
+1. Perform arithmetic operations.
+2. Use relational and logical operators.
+3. Demonstrate assignment and increment/decrement operators.
+4. Try bitwise operations and display results.
+
+Learning outcome: Understand how operators perform calculations and evaluate expressions.

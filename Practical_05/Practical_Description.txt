@@ -1,0 +1,11 @@
+PRACTICAL 05: VARIABLES AND CONSTANTS
+
+Objective: Declare variables and constants, assign values, and display them.
+
+Tasks:
+1. Declare variables and constants.
+2. Assign appropriate values.
+3. Print the stored values.
+4. Practise meaningful variable names and observe variable scope.
+
+Learning outcome: Understand how variables and constants store values in a C program.

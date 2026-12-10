@@ -1,0 +1,11 @@
+PRACTICAL 14: FIBONACCI SERIES
+
+Objective: Generate and display the Fibonacci series.
+
+Tasks:
+1. Accept the required number of terms.
+2. Initialize the first terms.
+3. Generate subsequent terms by adding the previous two terms.
+4. Display the series.
+
+Learning outcome: Use iterative logic to generate a number sequence.

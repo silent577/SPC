@@ -1,0 +1,11 @@
+PRACTICAL 12: ARMSTRONG NUMBER
+
+Objective: Check whether a number is an Armstrong number using a for loop.
+
+Tasks:
+1. Accept a number.
+2. Process its digits using a loop.
+3. Calculate the required sum of powered digits.
+4. Compare the result with the original number and display the outcome.
+
+Learning outcome: Practise digit processing, repetition, and conditional comparison.

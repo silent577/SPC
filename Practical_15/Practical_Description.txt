@@ -1,0 +1,11 @@
+PRACTICAL 15: CHECK NUMBER SIGN AND VOWEL OR CONSONANT
+
+Objective: Practise decision-making by classifying a number and an alphabet.
+
+Programs:
+A. Check whether a number is positive, negative, or zero.
+B. Check whether an input alphabet is a vowel or consonant.
+
+Tasks: Accept the input for each program, use suitable if-else conditions, and display the classification.
+
+Learning outcome: Apply conditional statements to solve simple classification problems.

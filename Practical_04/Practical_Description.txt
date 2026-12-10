@@ -1,0 +1,11 @@
+PRACTICAL 04: STUDENT INPUT AND FORMATTED OUTPUT
+
+Objective: Accept student information and display it in a formatted manner.
+
+Tasks:
+1. Read the student's name and age.
+2. Read marks in three subjects.
+3. Display the information using formatted output.
+4. Practise basic input and output statements.
+
+Learning outcome: Use standard input/output functions to collect and present user data clearly.

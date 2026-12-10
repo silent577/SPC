@@ -1,0 +1,11 @@
+PRACTICAL 10: GRADE CALCULATION
+
+Objective: Assign grades based on marks using decision-making statements.
+
+Tasks:
+1. Accept the required marks.
+2. Use if-else or an else-if ladder to determine the grade.
+3. Use switch-case to display grade remarks.
+4. Test with different marks.
+
+Learning outcome: Apply conditional statements and switch-case selection to a grading problem.

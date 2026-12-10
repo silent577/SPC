@@ -1,0 +1,11 @@
+PRACTICAL 24: MATRIX MULTIPLICATION
+
+Objective: Multiply two matrices using multidimensional arrays.
+
+Tasks:
+1. Accept the dimensions and elements of the matrices.
+2. Check whether their dimensions allow multiplication.
+3. Use nested loops to calculate the product matrix.
+4. Display the resulting matrix.
+
+Learning outcome: Understand two-dimensional arrays and the row-by-column process used in matrix multiplication.

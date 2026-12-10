@@ -1,0 +1,11 @@
+PRACTICAL 02: HELLO C PROGRAM
+
+Objective: Write and execute a simple C program that displays "Hello, C!" on the screen.
+
+Tasks:
+1. Write a program using the main() function.
+2. Include suitable comments and the required header.
+3. Compile and run the program.
+4. Identify the basic syntax and structure.
+
+Learning outcome: Become familiar with a minimal C program, its main() function, comments, and output.

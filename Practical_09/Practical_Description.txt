@@ -1,0 +1,11 @@
+PRACTICAL 09: EXPRESSION EVALUATION
+
+Objective: Evaluate arithmetic expressions using C operator precedence rules.
+
+Tasks:
+1. Write statements for the equations given in the practical.
+2. Use appropriate variables and data types.
+3. Evaluate the expressions using C.
+4. Observe operator precedence and associativity.
+
+Learning outcome: Translate mathematical expressions into C statements and understand expression evaluation.

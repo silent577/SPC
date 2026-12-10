@@ -1,0 +1,10 @@
+PRACTICAL 08: TERNARY OPERATOR AND TYPE CASTING
+
+Objective: Use the conditional (ternary) operator and practise type conversion.
+
+Tasks:
+1. Use the ternary operator to find the maximum of three numbers.
+2. Perform type casting between types such as int, float, and char.
+3. Display and compare the results.
+
+Learning outcome: Understand conditional expressions and explicit type conversion in C.

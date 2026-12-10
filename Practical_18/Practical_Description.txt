@@ -1,0 +1,12 @@
+PRACTICAL 18: FIBONACCI, EVEN-NUMBER SUM, AND LOOP CONTROL
+
+Objective: Practise sequence generation, summation, and loop-control statements.
+
+Programs:
+A. Print the first 10 Fibonacci numbers.
+B. Calculate the sum of even numbers up to N.
+C. Demonstrate break, continue, and goto in a loop.
+
+Tasks: Write and test each program separately and observe how loop-control statements affect execution.
+
+Learning outcome: Strengthen iterative programming skills and understand loop-control statements.

@@ -1,0 +1,11 @@
+PRACTICAL 06: DATA TYPES AND TYPE MODIFIERS
+
+Objective: Explore C data types and type modifiers.
+
+Tasks:
+1. Declare int, float, and char variables.
+2. Apply suitable type modifiers.
+3. Display values and use sizeof to examine storage sizes.
+4. Perform simple arithmetic operations.
+
+Learning outcome: Recognize common C data types, type modifiers, and sizeof.

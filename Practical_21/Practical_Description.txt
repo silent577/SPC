@@ -1,0 +1,11 @@
+PRACTICAL 21: STORAGE CLASSES
+
+Objective: Experiment with auto, static, register, and extern storage classes in C.
+
+Tasks:
+1. Declare variables using the specified storage classes.
+2. Observe their scope and lifetime during program execution.
+3. Compare their behaviour.
+4. Display values to demonstrate the differences.
+
+Learning outcome: Understand storage classes and their effect on variable scope and lifetime.

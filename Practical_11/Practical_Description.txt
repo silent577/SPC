@@ -1,0 +1,11 @@
+PRACTICAL 11: SUM OF NATURAL NUMBERS USING WHILE LOOP
+
+Objective: Calculate the sum of the first n natural numbers using a while loop.
+
+Tasks:
+1. Accept n.
+2. Initialize a counter and sum.
+3. Use a while loop to add the natural numbers up to n.
+4. Display the sum.
+
+Learning outcome: Use a while loop for repetition and cumulative calculations.

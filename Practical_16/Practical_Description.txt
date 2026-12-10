@@ -1,0 +1,10 @@
+PRACTICAL 16: PYRAMID AND STAR TRIANGLE PATTERNS
+
+Objective: Use nested loops to print pattern-based output.
+
+Tasks:
+1. Print the specified pyramid pattern.
+2. Print the specified star triangle pattern.
+3. Use nested loops to control rows, columns, and symbols.
+
+Learning outcome: Understand nested-loop execution and how loop structure controls patterns.

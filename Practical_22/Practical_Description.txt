@@ -1,0 +1,11 @@
+PRACTICAL 22: STUDENT MARKS USING ARRAYS AND MATRIX ADDITION
+
+Objective: Use arrays to store student marks and perform a basic matrix operation.
+
+Programs:
+A. Store student marks in an array, calculate total and average, and find the highest and lowest marks.
+B. Use two-dimensional arrays to perform matrix addition.
+
+Tasks: Create and test both programs using suitable array sizes and input values.
+
+Learning outcome: Practise one-dimensional and two-dimensional arrays, traversal, aggregation, and matrix addition.

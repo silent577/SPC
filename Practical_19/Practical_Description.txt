@@ -1,0 +1,11 @@
+PRACTICAL 19: PRIME NUMBERS BETWEEN INTERVALS USING FUNCTION
+
+Objective: Display prime numbers between a given interval using a user-defined function.
+
+Tasks:
+1. Accept the interval limits.
+2. Create a function to check whether a number is prime.
+3. Call the function for numbers in the interval.
+4. Display the prime numbers found.
+
+Learning outcome: Use functions to organize and reuse prime-checking logic.

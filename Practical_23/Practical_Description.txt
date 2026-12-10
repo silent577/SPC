@@ -1,0 +1,11 @@
+PRACTICAL 23: FIND DUPLICATES IN AN ARRAY
+
+Objective: Find duplicate values in a given array of integers.
+
+Tasks:
+1. Accept the array size and integer elements.
+2. Compare array elements to identify repeated values.
+3. Display the duplicate values found.
+4. Test with arrays containing repeated and non-repeated values.
+
+Learning outcome: Practise array traversal and element comparison.

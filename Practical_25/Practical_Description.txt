@@ -1,0 +1,10 @@
+PRACTICAL 25: MATRIX TRANSPOSE
+
+Objective: Find the transpose of a matrix using arrays.
+
+Tasks:
+1. Accept the matrix dimensions and elements.
+2. Use nested loops to interchange row and column positions.
+3. Display the transposed matrix.
+
+Learning outcome: Practise two-dimensional array indexing and matrix operations.

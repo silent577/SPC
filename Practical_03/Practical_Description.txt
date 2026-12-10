@@ -1,0 +1,11 @@
+PRACTICAL 03: MACROS AND PREPROCESSOR DIRECTIVES
+
+Objective: Understand C preprocessor directives and macros.
+
+Tasks:
+1. Include the standard input/output header using #include.
+2. Define constants or simple macros using #define.
+3. Use the macros in a program.
+4. Observe comments and preprocessor directives in the source.
+
+Learning outcome: Understand basic preprocessing, macros, and header inclusion in C.

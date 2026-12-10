@@ -1,0 +1,11 @@
+PRACTICAL 01: INSTALLATION AND SETUP OF C COMPILER
+
+Objective: Install a C compiler such as GCC or Code::Blocks, configure the development environment, and learn to compile and run a basic C program.
+
+Tasks:
+1. Install and configure the compiler or IDE.
+2. Create a simple Hello, World! program.
+3. Compile and execute it.
+4. Observe the program structure, preprocessing, and compilation flow.
+
+Learning outcome: Understand the basic C development setup and how a C program is built and run.

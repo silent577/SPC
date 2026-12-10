@@ -1,0 +1,11 @@
+PRACTICAL 17: NUMBER PATTERN
+
+Objective: Print the number pattern specified in the practical using nested loops.
+
+Tasks:
+1. Identify the number of rows and columns.
+2. Use nested loops to generate each row.
+3. Calculate or update the values printed in each position.
+4. Match the output layout shown in the practical.
+
+Learning outcome: Practise nested loops through number-pattern generation.
