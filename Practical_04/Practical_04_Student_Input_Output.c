@@ -1,34 +1,12 @@
 #include <stdio.h>
-#include <string.h>
-
 int main()
 {
-    char name[50];
-    int age;
-    float m1, m2, m3, total, percentage;
-
-    printf("Enter your full name: ");
-    fgets(name, sizeof(name), stdin);
-
-    name[strcspn(name, "\n")] = '\0';
-
-    printf("Enter your age: ");
-    scanf("%d", &age);
-
-    printf("Enter marks in three subjects: ");
-    scanf("%f %f %f", &m1, &m2, &m3);
-
-    total = m1 + m2 + m3;
-    percentage = total / 3;
-
-    printf("\n----- STUDENT DETAILS -----\n");
-    printf("Name       : %s\n", name);
-    printf("Age        : %d\n", age);
-    printf("Subject 1  : %.2f\n", m1);
-    printf("Subject 2  : %.2f\n", m2);
-    printf("Subject 3  : %.2f\n", m3);
-    printf("Total      : %.2f\n", total);
-    printf("Percentage : %.2f%%\n", percentage);
-
+    char n[50];
+    int a, x, y, z;
+    scanf("%s %d %d %d %d", n, &a, &x, &y, &z);
+    printf("Name: %s\n", n);
+    printf("Age: %d\n", a);
+    printf("Marks: %d %d %d\n", x, y, z);
+    printf("Total: %d\n", x + y + z);
     return 0;
 }
