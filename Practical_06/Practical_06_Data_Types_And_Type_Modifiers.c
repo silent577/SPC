@@ -1,28 +1,16 @@
 #include <stdio.h>
-
 int main()
 {
-    int a = 20, b = 6;
-    float x = 12.5;
-    double y = 25.6789;
-    char ch = 'A';
-
-    printf("Size of int: %zu bytes\n", sizeof(a));
-    printf("Size of float: %zu bytes\n", sizeof(x));
-    printf("Size of double: %zu bytes\n", sizeof(y));
-    printf("Size of char: %zu byte\n", sizeof(ch));
-
-    printf("\nArithmetic Operations\n");
-
-    printf("Addition: %d\n", a + b);
-    printf("Subtraction: %d\n", a - b);
-    printf("Multiplication: %d\n", a * b);
-    printf("Division: %d\n", a / b);
-    printf("Modulus: %d\n", a % b);
-
-    printf("\nType Casting\n");
-    printf("Integer division: %d\n", a / b);
-    printf("Float division: %.2f\n", (float)a / b);
-
+    printf("char: %lu\n", sizeof(char));
+    printf("short: %lu\n", sizeof(short));
+    printf("int: %lu\n", sizeof(int));
+    printf("long: %lu\n", sizeof(long));
+    printf("long long: %lu\n", sizeof(long long));
+    printf("unsigned int: %lu\n", sizeof(unsigned int));
+    printf("float: %lu\n", sizeof(float));
+    printf("double: %lu\n", sizeof(double));
+    printf("long double: %lu\n", sizeof(long double));
+    int a = 10, b = 3;
+    printf("%d %d %d %d %d\n", a + b, a - b, a * b, a / b, a % b);
     return 0;
 }
