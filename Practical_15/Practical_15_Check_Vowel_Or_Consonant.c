@@ -1,34 +1,24 @@
 #include <stdio.h>
-
 int main()
 {
-    char ch;
-
-    printf("Enter an alphabet: ");
-    scanf(" %c", &ch);
-
-    switch (ch)
+    char c;
+    scanf("%c", &c);
+    switch (c)
     {
-        case 'a':
-        case 'e':
-        case 'i':
-        case 'o':
-        case 'u':
-        case 'A':
-        case 'E':
-        case 'I':
-        case 'O':
-        case 'U':
-            printf("Vowel");
-            break;
-
-        default:
-            if ((ch >= 'a' && ch <= 'z') ||
-                (ch >= 'A' && ch <= 'Z'))
-                printf("Consonant");
-            else
-                printf("Invalid input");
+    case 'a':
+    case 'e':
+    case 'i':
+    case 'o':
+    case 'u':
+    case 'A':
+    case 'E':
+    case 'I':
+    case 'O':
+    case 'U':
+        printf("Vowel\n");
+        break;
+    default:
+        printf("Consonant\n");
     }
-
     return 0;
 }
