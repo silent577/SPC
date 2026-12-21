@@ -1,22 +1,13 @@
 #include <stdio.h>
-
 #define PI 3.14159
-#define COLLEGE "Chitkara University"
-
+#define MAX 100
+#define SQ(x) ((x) * (x))
 int main()
 {
-    // Declare variables
-    float radius, area;
-
-    printf("Enter radius: ");
-    scanf("%f", &radius);
-
-    /* Calculate area using macro PI */
-    area = PI * radius * radius;
-
-    printf("\nCollege: %s", COLLEGE);
-    printf("\nValue of PI: %.5f", PI);
-    printf("\nArea of circle: %.2f\n", area);
-
+    int r = 5;
+    // this comment has no effect on output
+    printf("PI = %.5f\n", PI);
+    printf("MAX = %d\n", MAX);
+    printf("Area = %.2f\n", PI * SQ(r));
     return 0;
 }
