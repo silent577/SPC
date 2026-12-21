@@ -1,19 +1,14 @@
 #include <stdio.h>
-
 int main()
 {
-    int n, i = 1, sum = 0;
-
-    printf("Enter a number: ");
+    int n, i = 1;
+    long long s = 0;
     scanf("%d", &n);
-
     while (i <= n)
     {
-        sum = sum + i;
+        s += i;
         i++;
     }
-
-    printf("Sum = %d", sum);
-
+    printf("%lld\n", s);
     return 0;
 }
