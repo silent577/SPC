@@ -1,40 +1,20 @@
 #include <stdio.h>
-#include <math.h>
-
 int main()
 {
-    int n, temp, digit, count = 0;
-    int sum = 0;
-
-    printf("Enter a number: ");
+    int n, t, d, c = 0, i, j;
+    long long s = 0, p;
     scanf("%d", &n);
-
-    if (n < 0)
+    for (t = n; t > 0; t /= 10) c++;
+    for (t = n; t > 0; t /= 10)
     {
-        printf("Not an Armstrong number");
-        return 0;
+        d = t % 10;
+        p = 1;
+        for (j = 0; j < c; j++) p *= d;
+        s += p;
     }
-
-    temp = n;
-
-    do
-    {
-        count++;
-        temp /= 10;
-    } while (temp != 0);
-
-    temp = n;
-
-    for (; temp > 0; temp /= 10)
-    {
-        digit = temp % 10;
-        sum += (int)pow(digit, count);
-    }
-
-    if (sum == n)
-        printf("%d is an Armstrong number", n);
+    if (s == n)
+        printf("Armstrong\n");
     else
-        printf("%d is not an Armstrong number", n);
-
+        printf("Not Armstrong\n");
     return 0;
 }
