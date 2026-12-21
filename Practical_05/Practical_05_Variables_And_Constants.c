@@ -1,28 +1,16 @@
 #include <stdio.h>
-
-int globalVar = 100;
-
-void display()
-{
-    int localVar = 50;
-
-    printf("Local variable: %d\n", localVar);
-    printf("Global variable: %d\n", globalVar);
-}
-
+#define PI 3.14
 int main()
 {
-    int age = 18;
-    float height = 1.85;
-    char grade = 'A';
-    const float PI = 3.14;
-
-    printf("Integer: %d\n", age);
-    printf("Float: %.2f\n", height);
-    printf("Character: %c\n", grade);
-    printf("Constant PI: %.2f\n", PI);
-
-    display();
-
+    int a = 10;
+    float b = 5.5;
+    char c = 'A';
+    const int d = 20;
+    printf("%d\n%.1f\n%c\n%d\n%.2f\n", a, b, c, d, PI);
+    {
+        int a = 99;
+        printf("Inner a = %d\n", a);
+    }
+    printf("Outer a = %d\n", a);
     return 0;
 }
