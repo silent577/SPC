@@ -1,25 +1,15 @@
 #include <stdio.h>
-
 int main()
 {
-    int n, temp, digit;
-    int count = 0, reverse = 0;
-
-    printf("Enter a number: ");
+    int n, c = 0, r = 0;
     scanf("%d", &n);
-
-    temp = n;
-
-    do
+    if (n == 0) c = 1;
+    while (n > 0)
     {
-        digit = temp % 10;
-        reverse = reverse * 10 + digit;
-        count++;
-        temp /= 10;
-    } while (temp != 0);
-
-    printf("Number of digits = %d\n", count);
-    printf("Reverse = %d\n", reverse);
-
+        r = r * 10 + n % 10;
+        n /= 10;
+        c++;
+    }
+    printf("Digits: %d\nReverse: %d\n", c, r);
     return 0;
 }
