@@ -1,28 +1,21 @@
 #include <stdio.h>
-
-int global = 100;
-
-void display()
+int g = 100;
+void f()
 {
     static int s = 0;
+    auto int a = 0;
     s++;
-
-    printf("Static variable: %d\n", s);
+    a++;
+    printf("static = %d, auto = %d\n", s, a);
 }
-
 int main()
 {
-    auto int a = 10;
-    register int r = 20;
-
-    extern int global;
-
-    printf("Auto variable: %d\n", a);
-    printf("Register variable: %d\n", r);
-    printf("Extern variable: %d\n", global);
-
-    display();
-    display();
-
+    extern int g;
+    register int r = 5;
+    printf("extern g = %d\n", g);
+    printf("register r = %d\n", r);
+    f();
+    f();
+    f();
     return 0;
 }
