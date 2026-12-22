@@ -1,40 +1,31 @@
 #include <stdio.h>
-
 int main()
 {
-    int a[10][10], b[10][10], sum[10][10];
-    int r, c;
-
-    printf("Enter rows and columns: ");
-    scanf("%d %d", &r, &c);
-
-    if (r < 1 || r > 10 || c < 1 || c > 10)
-        return 0;
-
-    printf("Enter first matrix:\n");
-
-    for (int i = 0; i < r; i++)
-        for (int j = 0; j < c; j++)
-            scanf("%d", &a[i][j]);
-
-    printf("Enter second matrix:\n");
-
-    for (int i = 0; i < r; i++)
-        for (int j = 0; j < c; j++)
-            scanf("%d", &b[i][j]);
-
-    printf("Sum of matrices:\n");
-
-    for (int i = 0; i < r; i++)
+    int n, i, j, r, c, t = 0, h, l;
+    int m[100], a[10][10], b[10][10], s[10][10];
+    scanf("%d", &n);
+    for (i = 0; i < n; i++) scanf("%d", &m[i]);
+    h = l = m[0];
+    for (i = 0; i < n; i++)
     {
-        for (int j = 0; j < c; j++)
+        t += m[i];
+        if (m[i] > h) h = m[i];
+        if (m[i] < l) l = m[i];
+    }
+    printf("Total: %d\nAverage: %.2f\nHighest: %d\nLowest: %d\n", t, (float)t / n, h, l);
+    scanf("%d %d", &r, &c);
+    for (i = 0; i < r; i++)
+        for (j = 0; j < c; j++) scanf("%d", &a[i][j]);
+    for (i = 0; i < r; i++)
+        for (j = 0; j < c; j++) scanf("%d", &b[i][j]);
+    for (i = 0; i < r; i++)
+    {
+        for (j = 0; j < c; j++)
         {
-            sum[i][j] = a[i][j] + b[i][j];
-            printf("%d ", sum[i][j]);
+            s[i][j] = a[i][j] + b[i][j];
+            printf("%d ", s[i][j]);
         }
-
         printf("\n");
     }
-
     return 0;
 }
