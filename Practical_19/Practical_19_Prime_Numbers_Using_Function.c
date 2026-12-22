@@ -1,33 +1,17 @@
 #include <stdio.h>
-
-int isPrime(int n)
+int p(int n)
 {
-    if (n < 2)
-        return 0;
-
-    for (int i = 2; i * i <= n; i++)
-    {
-        if (n % i == 0)
-            return 0;
-    }
-
+    int i;
+    if (n < 2) return 0;
+    for (i = 2; i * i <= n; i++)
+        if (n % i == 0) return 0;
     return 1;
 }
-
 int main()
 {
-    int start, end;
-
-    printf("Enter starting and ending values: ");
-    scanf("%d %d", &start, &end);
-
-    printf("Prime numbers: ");
-
-    for (int i = start; i <= end; i++)
-    {
-        if (isPrime(i))
-            printf("%d ", i);
-    }
-
+    int a, b, i;
+    scanf("%d %d", &a, &b);
+    for (i = a; i <= b; i++)
+        if (p(i)) printf("%d ", i);
     return 0;
 }
