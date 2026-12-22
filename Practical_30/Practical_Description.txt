@@ -1,0 +1,4 @@
+Experiment No. 30
+Aim: Write a menu-driven program to demonstrate in-built string functions such as strlen, strcat, strcpy, strcmp, and strrev.
+Concept Used: The program uses string handling functions from string.h. A switch-case menu selects the operation: finding string length, concatenating strings, copying a string, comparing strings, or reversing a string using a loop.
+Note: The reverse operation is implemented manually because strrev is not part of the ISO C standard library.
