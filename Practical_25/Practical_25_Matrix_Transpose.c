@@ -1,32 +1,14 @@
 #include <stdio.h>
-#define PI = 3.1415926535
-
 int main()
 {
-    int a[10][10], r, c;
-
-    printf("Enter rows and columns: ");
+    int r, c, i, j, a[10][10];
     scanf("%d %d", &r, &c);
-
-
-    if (r < 1 || r > 10 || c < 1 || c > 10)
-        return 0;
-
-    printf("Enter matrix elements:\n");
-
-    for (int i = 0; i < r; i++)
-        for (int j = 0; j < c; j++)
-            scanf("%d", &a[i][j]);
-
-    printf("Transpose:\n");
-
-    for (int j = 0; j < c; j++)
+    for (i = 0; i < r; i++)
+        for (j = 0; j < c; j++) scanf("%d", &a[i][j]);
+    for (j = 0; j < c; j++)
     {
-        for (int i = 0; i < r; i++)
-            printf("%d ", a[i][j]);
-
+        for (i = 0; i < r; i++) printf("%d ", a[i][j]);
         printf("\n");
     }
-
     return 0;
 }
